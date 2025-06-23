@@ -1,3 +1,3 @@
-#!/bin/bash
-echo "Hello 01-$(whoami)!"
+#! /bin/bash
+echo "Hello hamdi!"
 
