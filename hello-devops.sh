@@ -1,3 +1,3 @@
 #! /bin/bash
-echo "Hello hamdi!"
+echo "Hello hmejri!"
 
