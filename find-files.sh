@@ -1,4 +1,3 @@
 #! /bin/bash
 
-find ./  "*/.*" \( -name "*z" -o -name "a*" \) 
-
+find . \( .name 'a*' -o -type f -name '*z' \)
