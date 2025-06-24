@@ -1,6 +1,6 @@
 #! /bin/bash
 
-find . -type f -name "*.txt" -exec basename {} .txt ;
+find . -regex ".*\.txt"  | cut -d '/' -f3 | cut -d '.' -f1
 
 
 
