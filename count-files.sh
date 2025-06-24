@@ -1,5 +1,5 @@
 #! /bin/bash
-find . -type d | wc -l
+find . -type d ! -path "*/.git*" | wc -l
 
 
 
