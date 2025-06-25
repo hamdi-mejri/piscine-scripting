@@ -5,7 +5,7 @@ export MY_PI=3.142
 
 #printenv | grep -E 'MY_MESSAGE='	
 
-printenv | grep -E '^MY(MESSAGE|NUM|PI)='
+printenv | grep -E '^MY_(MESSAGE|NUM|PI)='
 
 
 
