@@ -1,0 +1,21 @@
+#! /bin/bash
+MY_MESSAGE="Hello World"
+MY_NUM=100
+MY_PI=3.142
+MY_ARR=(one two three four five) 
+
+echo $MY_MESSAGE
+echo $MY_NUM
+echo $MY_PI
+IFS=, 
+echo "${MY_ARR[*]}"
+
+
+
+
+
+
+
+# ls -l  --time-style=long-iso | sed '1d' | awk '{print $1,$6,$7,$8}'
+
+
