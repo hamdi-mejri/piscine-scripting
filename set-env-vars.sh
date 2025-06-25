@@ -10,9 +10,9 @@ printenv
 
 
 
-echo "MY_NUM=",$MY_NUM
-echo "MY_PI",$MY_PI
-echo "MY_MESSAGE",$MY_MESSAGE
+printf "MY_NUM=$MY_NUM \n" 
+printf "MY_PI=$MY_PI \n" 
+printf "MY_MESSAGE=$MY_MESSAGE \n"
 
 
 
