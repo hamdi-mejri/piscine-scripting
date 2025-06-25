@@ -1,5 +1,5 @@
 #! /bin/bash
 
 pwd
-printenv | grep 'h' | cut -d '=' -f 1
+printenv | cut -d '=' -f 1 | grep -i 'h' 
 
