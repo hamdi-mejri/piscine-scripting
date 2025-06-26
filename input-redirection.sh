@@ -8,4 +8,6 @@ The current user is:$USER
 end
 EOF
 
+chmod +x show-info.sh
+
 	
