@@ -1,7 +1,6 @@
 #! /bin/bash
-x=10
-y=5
-if [ "$x" -gt "$y" ]; then
+
+if [ "$1" -gt "$2" ]; then
     printf "true"
 else
     printf "false"
