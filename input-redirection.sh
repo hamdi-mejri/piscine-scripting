@@ -1,12 +1,11 @@
 #! /bin/bash
 cat << 'EOF' > show-info.sh
 
-cat -e << EOT
+cat -e << end
 PATH: $PATH
 HOME: $HOME
 USER: $USER
-EOT
+end
 EOF
 
-chmod +x show-info.sh
 
