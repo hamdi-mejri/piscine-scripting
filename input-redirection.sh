@@ -2,10 +2,10 @@
 cat << 'EOF' > show-info.sh
 
 cat -e << end
-PATH: $PATH
-HOME: $HOME
-USER: $USER
+The current directory is:"PWD: $PWD
+The default paths are:PATH: $PATH
+The current user is:USER: $USER
 end
 EOF
 
-
+	
