@@ -1,6 +1,6 @@
 #! /bin/bash
 
-if [ "$1" -gt "$2" ]; then
+if [ "$X" -gt "$Y" ]; then
     printf "true"
 else
     printf "false"
