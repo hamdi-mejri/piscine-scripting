@@ -1,13 +1,13 @@
-#! /bin/bash
+#!/bin/bash
 
-cat >> show-info.sh << 'EOF'
+cat << 'EOF' > show-info.sh
+#!/bin/bash
 cat -e << EOT
-
-The current directory is: $PWD
-The default paths are: $PATH
+The current directory is: $PATH
+The default paths are: $HOME
 The current user is: $USERNAME
+EOT
+EOF
 
 
 
-
-	
