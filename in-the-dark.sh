@@ -1,4 +1,3 @@
 #! /bin/bash
-ls -R | grep '\.txt&'  | cat << EOF >> new   
-Search complete
-EOF
+(ls -R | grep '\.txt$' && echo "Search complete" > new) &
+jobs
