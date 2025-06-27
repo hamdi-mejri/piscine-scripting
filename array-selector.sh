@@ -2,9 +2,11 @@
 
 couleur=("red" "blue" "green" "white" "black")
 taille=${#couleur[@]}
-
-if ! [[ "$1" =~ ^-?[0-9]+$ ]]; then
+echo $1
+if ! [[ "$1" =~ ^-?[1-9]+$ ]]; then
+  
   echo "Error"
+  
   exit 1
 fi
 
