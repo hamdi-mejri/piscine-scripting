@@ -6,7 +6,7 @@ y=$2
 if [ "$#" -ne 2 ]; then
   echo "Error: The script only works with two arguments!"
   exit 0
-elif ! [[ "$x" =~ ^[0-9]+$ ]] || ! [[ "$y" =~ ^[0-9]+$ ]] ; then
+elif ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]] ; then
     echo "Error: Only two numeric arguments are acceptable!"
   exit 0
 
