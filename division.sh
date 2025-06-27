@@ -17,7 +17,7 @@ if ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
 fi
 
 
-resultat=$(echo "$1" / "$2" | bc -l )
+resultat=$(echo "$x" / "$y" | bc -l )
 resultat=$(echo "$resultat" | sed 's/\.0*$//;s/\.\([0-9]*[1-9]\)0*$/.\1/')
 resultat=$(echo $resultat | cut -d. -f1)
 echo "$resultat"
