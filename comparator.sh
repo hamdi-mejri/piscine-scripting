@@ -3,6 +3,11 @@ x=$1
 y=$2
 
     
+if [ "$#" -ne 2 ]; then
+  echo "Error: The script only works with two arguments!"
+  exit 0
+fi
+ 
 
     if [[ x -gt y ]]; then
   
@@ -12,4 +17,3 @@ y=$2
     else 
     echo $x "=" $y
     fi
-
