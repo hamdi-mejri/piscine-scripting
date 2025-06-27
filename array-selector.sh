@@ -1,7 +1,7 @@
 #! /bin/bash
 
 couleur=("red" "blue" "green" "white" "black")
-taille=${#couleur[@]}
+
 
 if ! [[ "$1" =~ ^-?[1-9]+$ ]]; then
   
