@@ -3,7 +3,7 @@
 
 Path_f=$1
 
-if ! [ "$#" -ne 1 ]; then
+if ! [[ "$#" -ne 1 ]]; then
 
     if [[ -f "$Path_f" ]]; then
     echo "File exists"
