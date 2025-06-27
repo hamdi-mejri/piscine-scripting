@@ -1,23 +1,23 @@
 #! /bin/bash
 
 couleur=("red" "blue" "green" "white" "black")
-taille=${#couleur[@]}
 
-if ! [[ "$1" =~ ^-?[0-9]+$ ]]; then
+
+if ! [[ "$1" =~ ^-?[0-9]+$ ]] || [ "$#" -ne 1 ]; then
   
   echo "Error"
   
 
-fi
+else
+    pos=$(( $1 - 1 ))
+    
+    taille=${#couleur[@]} 
 
-if [ "$#" -ne 1 ]; then
+    if (( $pos < 0 || $pos >= $taille )); then
     echo "Error"
 
+    else
+    echo "${couleur[$pos]}"
+
+    fi
 fi
-
-if [ "$1" -gt "$taille" ]; then
-    echo "Error"
-
-fi
-
-echo "${couleur[$(($1-1))]}"
