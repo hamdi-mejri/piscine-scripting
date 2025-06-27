@@ -13,7 +13,7 @@ fi
 
 if ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
   echo "Error: both arguments must be integers"
-  exit 1
+  exit 0
 fi
 
 
