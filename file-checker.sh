@@ -6,7 +6,7 @@ Path_f=$1
 if ! [ "$#" -ne 1 ]; then
 
     if [[ -f "$Path_f" ]]; then
-    echo "exists"
+    echo "File exists"
 
     fi
 
