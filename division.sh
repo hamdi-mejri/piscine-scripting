@@ -11,12 +11,8 @@ echo "Error: division by zero is not allowed"
 exit 0
 fi
 
-if ! [[ "$x" =~ ^-?[0-9]+$ ]]; then
-  echo "Error: x is not an integer"
-  exit 0
-fi
-if ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
-  echo "Error: y is not an integer"
+if ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
+  echo "Error: both arguments must be integers"
   exit 0
 fi
 
