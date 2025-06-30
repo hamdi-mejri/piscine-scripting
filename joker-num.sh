@@ -26,15 +26,12 @@ echo "Enter your guess ($tries_left tries left)"
     echo "Go Up"
   
     ((tries_left--))
-    elif [[ $guess -eq $secret ]]; then
+    else
     echo "Congratulations, you found the number in $i moves!"
     exit 0
       fi
       
 done
 
-
-
-
-      echo "You lost, the number was $secret"
+echo "You lost, the number was $secret"
       
