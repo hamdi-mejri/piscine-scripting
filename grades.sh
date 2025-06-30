@@ -22,15 +22,15 @@ exit 1
 
 
 elif [[ $grade -ge 90 ]]; then
-echo $name: "You did an excellent job!"
+echo $name:"You did an excellent job!"
 
 elif [[ $grade -ge 70 ]]; then
-echo $name: "You did a good job!"
+echo $name:"You did a good job!"
 elif [[ $grade -ge 50 ]]; then
-echo $name: "You need a bit more effort!"
+echo $name:"You need a bit more effort!"
 
 else 
-echo $name: "You had a poor performance!"
+echo $name:"You had a poor performance!"
 
 fi
 
