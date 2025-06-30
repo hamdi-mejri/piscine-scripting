@@ -1,8 +1,9 @@
-#! /bin/bash
+#!/bin/bash
+
 nbr_student=$1
 
 if [ "$#" -ne 1 ]; then
-  echo "Error: expect 1 argument only!"
+ >&2 echo "Error: expect 1 argument only!"
   exit 1
 fi
 
@@ -16,7 +17,7 @@ read -p "Student Name #$i " name
 
 read -p "Student Grade #$i " grade
 if  [[ $grade -gt  100 ]] || ! [[ "$grade" =~ ^-?[0-9]+$ ]]; then
-echo "Error: The grade $grade is not a valid input. Only numerical grades between 0 and 100 are accepted."
+>&2 echo "Error: The grade $grade is not a valid input. Only numerical grades between 0 and 100 are accepted."
 exit 1
 
 
