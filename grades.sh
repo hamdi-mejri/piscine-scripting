@@ -12,10 +12,10 @@ for ((i=1; i<=$nbr_student; i++)) do
 
 
 
-echo 
-read -p "Student Name #$i " name
 
-read -p "Student Grade #$i " grade
+read -p "Student Name #$i" name
+
+read -p "Student Grade #$i" grade
 if  [[ $grade -gt  100 ]] || ! [[ "$grade" =~ ^-?[0-9]+$ ]]; then
 >&2 echo "Error: The grade $grade is not a valid input. Only numerical grades between 0 and 100 are accepted."
 exit 1
