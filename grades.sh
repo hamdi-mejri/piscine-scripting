@@ -21,7 +21,7 @@ exit 1
 
 
 elif [[ $grade -ge 90 ]]; then
-echo $name ": You did an excellent job!"
+echo $name ":You did an excellent job!"
 
 elif [[ $grade -ge 70 ]]; then
 echo $name ": You did a good job!"
