@@ -29,7 +29,7 @@ echo $name: "You did a good job!"
 elif [[ $grade -ge 50 ]]; then
 echo $name: "You need a bit more effort!"
 
-elif [[ $grade -lt 50 ]]; then
+else 
 echo $name: "You had a poor performance!"
 
 fi
