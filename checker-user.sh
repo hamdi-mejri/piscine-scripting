@@ -1,6 +1,5 @@
 #!/bin/bash
 
-nbr_student=$1
 
 if [ "$#" -ne 2 ]; then
   echo "Error: expect 2 argument only!"
@@ -25,9 +24,7 @@ case "$1" in
         
 
         ;;
-    
-       
-    
+  
   * )
  
     ;;
