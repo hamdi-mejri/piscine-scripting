@@ -1,29 +1,34 @@
 #! /bin/bash
 
-x=$1
 op=$2
-y=$3
+
 
 do_add(){
+x=$1
 
-    echo $(( $x + $y ))
+y=$2
+echo $((x + y))
 }
 do_sub(){
-
-    echo $(( $x - $y ))
+x=$1
+y=$2
+    echo $(( x - y ))
 }
 
 do_mult(){
-
-    echo $(( $x * $y ))
+x=$1
+y=$2
+    echo $(( x * y ))
 }
 
 do_divide(){
+x=$1
+y=$2
     if [ "$y" ==  0 ]; then
 echo "Error: division by 0"
 exit 2
 fi
-    echo $(( $x / $y ))
+    echo $(( x / y ))
 }
 
 
@@ -33,25 +38,29 @@ if [ "$#" -ne 3 ]; then
   exit 1
   
   fi
-if ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
+if ! [[ "$1" =~ ^-?[0-9]+$ ]] || ! [[ "$3" =~ ^-?[0-9]+$ ]]; then
     echo "Error: invalid number"
     exit 4
 fi
 case "$op" in
-  "+"|"-"|"*"|"/" )
-  if [[ "$op" == "+" ]]; then
-         
-       do_add $x $y
-  elif [[ "$op" == "-" ]]; then
-        do_sub $x $y
-  elif [[ "$op" == "*" ]]; then
-        do_mult $x $y
-  elif [[ "$op" == "/" ]]; then
-        do_divide $x $y  
-   
-  fi
+  "+" )
   
+         
+       do_add $1 $3
     ;;
+    "-" )
+ 
+        do_sub $1 $3
+        ;;
+    "*" )
+  
+        do_mult $1 $3
+        ;;
+    "/")
+
+        do_divide $1 $3  
+    ;;  
+    
   * )
     echo "Error: invalid operator"
     exit 3
