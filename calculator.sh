@@ -30,7 +30,7 @@ fi
 
 if [ "$#" -ne 3 ]; then
   echo "Error: expect 3 arguments"
-  
+  exit 1
   
   fi
 if ! [[ "$x" =~ ^-?[0-9]+$ ]] || ! [[ "$y" =~ ^-?[0-9]+$ ]]; then
@@ -53,7 +53,7 @@ case "$op" in
   
     ;;
   * )
-    echo "ERREUR : Opérateur invalide"
-    exit 1
+    echo "Error: invalid operator"
+    exit 3
     ;;
 esac
