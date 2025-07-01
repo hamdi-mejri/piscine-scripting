@@ -18,10 +18,11 @@ def day_from_number(day_number):
      return calendar[day_number]
     
 def day_to_number(day):
-    if day not in calendar.values():  
-        return 
-    else:
-         for number, name in calendar.items():
-             if name == day:
-                return number
+   
+  
+    for number, name in calendar.items():
+        if day not in calendar.values():  
+            return 
+        elif name == day:
+            return number
     
