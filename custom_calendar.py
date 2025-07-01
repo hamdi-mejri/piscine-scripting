@@ -1,5 +1,3 @@
-
-
 calendar = {
     1: "Monday",
     2: "Tuesday",
@@ -10,17 +8,15 @@ calendar = {
     7: "Sunday"
 }
 
-
 def day_from_number(day_number):
-    if day_number not in range(1,7):
-        return 
-    else:
-     return calendar.get(day_number)
+    # On accepte 1 à 7 inclus
+    return calendar.get(day_number)
     
 def day_to_number(day):
-    if day not in calendar.values():  
-            return 
-    for number, name in calendar.items():
+    # On vérifie d’abord que le jour est bien dans les valeurs
+    if day not in calendar.values():
+        return None
+    # Puis on inverse la recherche
+    for num, name in calendar.items():
         if name == day:
-            return number
-    
+            return num
