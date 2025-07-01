@@ -15,7 +15,7 @@ def day_from_number(day_number):
     if day_number not in range(1,7):
         return 
     else:
-     return calendar[day_number]
+     return calendar.get(day_number)
     
 def day_to_number(day):
     if day not in calendar.values():  
