@@ -1,5 +1,5 @@
 
-import custom_calendar
+
 calendar = {
     1: "Monday",
     2: "Tuesday",
