@@ -12,7 +12,7 @@ number = arg
 
 candidates ={}
 for i in range(number):
-    print("Add a new candidate:")
+    print("Add a new candidate:\n")
     name = input("name:")
     age = int(input("age:"))
     candidates[name]=age
