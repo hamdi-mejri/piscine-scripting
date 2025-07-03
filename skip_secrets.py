@@ -1,21 +1,19 @@
 #!/usr/bin/env python3
-import os
 import sys
+import os
 
-filepath=sys.argv[1]
+# Vérification du nombre d'arguments
+if len(sys.argv) != 2:
+    sys.exit(1)
 
+filepath = sys.argv[1]
 
+# Vérifie si le fichier existe et est lisible
+if not os.path.isfile(filepath) or not os.access(filepath, os.R_OK):
+    sys.exit(1)
 
-if len(sys.argv) !=2 or not os.access(filepath, os.R_OK): 
-    
-    print(exit(1))
-else:
-  print("ok")
-  with open(filepath ,'r', encoding='utf-8') as f:
-        with open('out.txt', 'w', encoding='utf-8') as d:
-            for line in f:
-                if 'pineapple' in line:
-                        break
-                d.write(line)
-                
-            
+# Lecture du fichier et écriture dans out.txt en sautant les lignes contenant "pineapple"
+with open(filepath, 'r', encoding='utf-8') as infile, open('out.txt', 'w', encoding='utf-8') as outfile:
+    for line in infile:
+        if 'pineapple' not in line:
+            outfile.write(line)
