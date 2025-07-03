@@ -1,26 +1,17 @@
 import json
 
 class User:
-    def __init__(self, username='user', email='something@mail.com'):
+    def __init__(self, username="default", email="default@email.com"):
         self.username = username
         self.email = email
 
-    # Pour que la comparaison (==) fonctionne dans les tests
-    def __eq__(self, other):
-        if not isinstance(other, User):
-            return False
-        return self.username == other.username and self.email == other.email
-
-def create_new_user(json_str):
-    try:
-        data = json.loads(json_str)
-    except json.JSONDecodeError:
-        return User()  # Par défaut si JSON invalide
-
-    if isinstance(data, dict) and 'username' in data and 'email' in data:
-        return User(username=data['username'], email=data['email'])
-    else:
-        return User()  # Par défaut si dict invalide
+def create_new_user(user_dict):
+    if isinstance(user_dict, dict) and 'username' in user_dict and 'email' in user_dict:
+        return User(username=user_dict['username'], email=user_dict['email'])
+    return User()
 
 def user_to_json(user):
-    return json.dumps({"username": user.username, "email": user.email})
+    if not isinstance(user, User):
+        raise ValueError("Input must be a User object")
+    user_dict = {'username': user.username, 'email': user.email}
+    return json.dumps(user_dict)
