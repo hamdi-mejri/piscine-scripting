@@ -5,6 +5,11 @@ class User:
         self.username = username
         self.email = email
 
+    def __eq__(self, other):
+        if isinstance(other, User):
+            return self.username == other.username and self.email == other.email
+        return False
+
 def create_new_user(data: dict) -> User:
     # Vérifie la validité du dict (présence de 'username' et 'email')
     if isinstance(data, dict) and 'username' in data and 'email' in data:
