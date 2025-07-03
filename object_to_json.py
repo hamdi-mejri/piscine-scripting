@@ -5,23 +5,20 @@ class User:
         self.username = username
         self.email = email
 
-    def __eq__(self, other):
-        if isinstance(other, User):
-            return self.username == other.username and self.email == other.email
-        return False
+def create_new_user(json_str):
+    try:
+        data = json.loads(json_str)
+    except json.JSONDecodeError:
+        return None  # entrée invalide
 
-def create_new_user(data: dict) -> User:
-    # Vérifie la validité du dict (présence de 'username' et 'email')
     if isinstance(data, dict) and 'username' in data and 'email' in data:
         return User(username=data['username'], email=data['email'])
     else:
-        return User()  # utilisateur par défaut
+        return None  # entrée invalide
 
-def user_to_json(user: User) -> str:
-    # Transforme l'objet User en dict pour la sérialisation JSON
-    user_dict = {
-        'username': user.username,
-        'email': user.email
-    }
-    # Retourne la chaîne JSON
-    return json.dumps(user_dict)
+def user_to_json(user):
+    if user is None:
+        return "{}"
+    else:
+        # transforme l'objet User en dict puis en JSON
+        return json.dumps({"username": user.username, "email": user.email})
