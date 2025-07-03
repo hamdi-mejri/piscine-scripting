@@ -1,25 +1,22 @@
 import json
 
 class User:
-    username = 'user'
-    email = 'something@mail.com'
+    def __init__(self, username='user', email='something@mail.com'):
+        self.username = username
+        self.email = email
 
 def create_new_user(data: dict) -> User:
-    # Vérifier que les clés 'username' et 'email' sont dans le dictionnaire
-    if 'username' in data and 'email' in data:
-        user = User()                # Créer un nouvel objet User
-        user.username = data['username']  # Modifier l'attribut username
-        user.email = data['email']        # Modifier l'attribut email
-        return user
+    # Vérifie la validité du dict (présence de 'username' et 'email')
+    if isinstance(data, dict) and 'username' in data and 'email' in data:
+        return User(username=data['username'], email=data['email'])
     else:
-        # Retourner l'utilisateur par défaut
-        return User()
+        return User()  # utilisateur par défaut
 
 def user_to_json(user: User) -> str:
-    # Construire un dictionnaire à partir de l'objet User
+    # Transforme l'objet User en dict pour la sérialisation JSON
     user_dict = {
-        "username": user.username,
-        "email": user.email
+        'username': user.username,
+        'email': user.email
     }
-    # Convertir ce dictionnaire en chaîne JSON
+    # Retourne la chaîne JSON
     return json.dumps(user_dict)
