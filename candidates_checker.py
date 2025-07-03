@@ -5,16 +5,16 @@ if len(sys.argv) != 2:
     print("Error: wrong number of arguments")
     sys.exit(1)
 
-# Si on arrive ici, on a exactement un argument
+
 arg = int(sys.argv[1])
 number = arg
 
 
 candidates ={}
 for i in range(number):
-    print("Add a new candidate:\n")
-    name = input("name:")
-    age = int(input("age:"))
+    print("Add a new candidate:")
+    name = input("name: ")
+    age = int(input("age: "))
     candidates[name]=age
     
     
