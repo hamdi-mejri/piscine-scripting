@@ -9,7 +9,7 @@ def to_do(input):
             month   = date_obj.strftime("%B")
             year    = date_obj.strftime("%Y")
             line    = f"{weekday} {day} {month} {year}: {task}\n"
-        f.write(line)
+            f.write(line)
 
     
     
