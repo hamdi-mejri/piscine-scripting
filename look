@@ -1,5 +1,4 @@
 #! /bin/bash
 
 
-
-find . -iname "a*" || -type f "*z" || (-type f "z*" && -type f "*a!")
+find . \( -type f -name 'a*' -o -name '*z' \)
